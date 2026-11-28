@@ -1,0 +1,29 @@
+# HerbTrust — Smart Contract Deployment Details
+
+## Network Information
+- Network: Avalanche Fuji Testnet
+- Chain ID: 43113
+- Native Currency: AVAX
+- RPC URL: https://api.avax-test.network/ext/bc/C/rpc
+- Block Explorer: https://build.avax.network/explorer/fuji/c-chain
+
+## Smart Contract Information
+- Contract Name: HerbBatchRegistry
+- Contract Address: 0x3A4E21a1cDCB26858C6dcD0732f700531908264B
+
+## Deployment Transaction
+- Transaction Hash: 0xeedd20f506151eb59172c9d114ec3591eba2bb3325c250e10010e342e4884755
+- Deployment Block: 61745689
+- Transaction Position: 0
+
+## Developer
+- Project: HerbTrust
+- Role: Blockchain & Web3 Lead
+- Smart Contract Language: Solidity
+- Development Environment: Remix IDE
+- Wallet: MetaMask
+
+## Deployment Status
+Successfully deployed to Avalanche Fuji Testnet.
+
+Note: This is a testnet deployment. The contract uses test AVAX and is not deployed on Avalanche Mainnet.
