@@ -1,0 +1,10 @@
+{
+  "contractName": "HerbBatchRegistry",
+  "network": "Avalanche Fuji",
+  "chainId": 43113,
+  "contractAddress": "0x3A4E21a1cDCB26858C6dcD0732f700531908264B",
+  "deploymentTransaction": "0xeedd20f506151eb59172c9d114ec3591eba2bb3325c250e10010e342e4884755",
+  "deployBlock": 61745689,
+  "transactionPosition": 0,
+  "explorer": "https://build.avax.network/explorer/fuji/c-chain"
+}
